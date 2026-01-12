@@ -1,0 +1,578 @@
+<html>
+    <head>
+        <title>Fromsoftware Games</title>
+        <link rel="stylesheet" href="css/all.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+            <a class="navbar-brand navbar-brand border-right border-secondary pr-3" href="#">
+                <img src="images/logo.png" width="160">
+            </a>
+
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">Games</a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item text-secondary" href="#">Dark souls 1</a>
+                            <a class="dropdown-item text-secondary" href="#">Dark souls 2</a>
+                            <hr class="dropdown-divider">
+                            <a class="dropdown-item text-secondary" href="#">Bloodborne</a>
+                            <a class="dropdown-item text-secondary" href="#">Dark souls 3</a>
+                            <a class="dropdown-item text-secondary" href="#">Sekiro</a>
+                            <a class="dropdown-item text-secondary" href="#">Elden ring</a>
+                            <a class="dropdown-item text-secondary" href="#">Armored core 6</a>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+            </div>
+            <form class="form-inline d-flex">|
+                <div class="input-group-prepend">
+                    <input type="search" class="form-control mr-2 border-dark" placeholder="Search" id="search" aria-label="Search">
+                    <button class="btn btn-dark text-white mr-2" type="sumbit">Search</button>
+                    <button class="btn btn-light text-dark border border-dark mr-2" data-toggle="modal" data-target="#myModal" type="button">Login</button>
+                </div>
+            </form>
+        </nav>
+        <div class="modal fade" id="myModal">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h4 class="modal-title text-dark">Log in</h4>
+                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="form-group">
+                            <label for="usr">Email address:</label>
+                            <input type="email" class="form-control" id="usr" name="username" placeholder="Email address">
+                        </div>
+                        <div class="form-group">
+                            <label for="usr">Password</label>
+                            <input type="password" class="form-control" id="usr" name="username" placeholder="***">
+                        </div>
+                        <div class="form-check">
+                            <label class="form-check-label">
+                                <input type="checkbox" class="form-check-input" value="">Remember me
+                            </label>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-block btn-dark text-white" data-dismiss="modal">Log in</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex flex-column position-fixed" style="right: 0; top: 250px; z-index: 10;">
+            <a href="#" class="mb-3 text-dark"><i class="fab fa-facebook-square fa-2x"></i></a>
+            <a href="#" class="mb-3 text-dark"><i class="fab fa-twitter-square fa-2x"></i></a>
+            <a href="#" class="mb-3 text-dark"><i class="fab fa-whatsapp-square fa-2x"></i></a>
+            <a href="#" class="mb-3 text-dark"><i class="fab fa-instagram-square fa-2x"></i></a>
+            <a href="#" class="mb-3 text-dark"><i class="fab fa-linkedin fa-2x"></i></a>
+        </div>
+        <div class="carousel slide" id="demo" data-ride="carousel" style="height: 100vh;">
+            <ul class="carousel-indicators">
+                <li data-target="#demo" data-slide-to="0" class="active"></li>
+                <li data-target="#demo" data-slide-to="1"></li>
+                <li data-target="#demo" data-slide-to="2"></li>
+                <li data-target="#demo" data-slide-to="3"></li>
+            </ul>
+            <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                    <img src="images/img1.png" alt="Elden ring" class="h-100 w-100">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-5 border border-light" style="background-color:rgba(16, 16, 16, 0.459);">
+                            <h2>Elden ring</h2>
+                            <p class="pb-3 pt-3 text-light">A vast world filled with ancient ruins, deadly enemies, and breathtaking landscapes — crafted by FromSoftware and George R. R. Martin.</p>
+                            <button class="btn btn-success text-white border border-dark mr-2" type="button">Buy now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/img2.png" alt="Bloodborne" class="h-100 w-100">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-5 border border-light" style="background-color:rgba(16, 16, 16, 0.459);">
+                            <h2>Bloodborne</h2>
+                            <p class="pb-3 pt-3 text-light">A haunting Gothic city where hunters face terrifying beasts and uncover truths far beyond human understanding.</p>
+                            <button class="btn btn-success text-white border border-dark mr-2" type="button">Buy now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/img3.png" alt="Dark soul" class="h-100 w-100">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-5 border border-light" style="background-color:rgba(16, 16, 16, 0.459);">
+                            <h2>Dark Souls</h2>
+                            <p class="pb-3 pt-3 text-light">A cursed world of fallen kingdoms and brutal challenges where only perseverance carries you forward.</p>
+                            <button class="btn btn-success text-white border border-dark mr-2" type="button">Buy now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/img4.png" alt="Armored Core 6" class="h-100 w-100">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-5 border border-light" style="background-color:rgba(16, 16, 16, 0.459);">
+                            <h2>Armored Core 6</h2>
+                            <p class="pb-3 pt-3 text-light">Fast-paced mech combat across a war-torn planet where every mission tests your reflexes and strategy.</p>
+                            <button class="btn btn-success text-white border border-dark mr-2" type="button">Buy now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#demo" class="carousel-control-prev" data-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </a>
+            <a href="#demo" class="carousel-control-next" data-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </a>
+        </div>
+        <div class="container-fluid bg-light pt-2 pb-3">
+            <h2 class="text-center text-dark">Welcome</h2>
+            <p class="text-secondary">Welcome to the Realms of FromSoftware — step into worlds forged through myth, steel, and relentless challenge. Whether you wander the cursed lands of Lordran, brave the gothic nightmares of Yharnam, tread the shattered grace of the Lands Between, or pilot a mercenary’s AC across the fires of Rubicon — every journey is crafted with depth, mystery, and unforgiving beauty. Raise your weapon, steady your resolve, and embrace a universe where every victory is earned, every secret whispers, and every step invites you to transcend your limits.</p>
+            <button class="btn btn-dark text-white d-block mx-auto">Learn more</button>
+        </div>
+        <hr>
+        <div class="container-fluid bg-light">
+            <h2 class="text-center text-dark p-5">The Most Popular Games From Our Studio</h2>
+        </div>
+        <div id="accordion" class="mt-4">
+            <div class="card">
+                <div class="card-header"><a href="#collapseOne" class="d-block text-dark p-3" data-toggle="collapse">Elden ring</a></div>
+            </div>
+            <div class="collapse" id="collapseOne" data-parent="#accordion">
+                <div class="card-body text-secondary">
+                    A vast and mysterious world filled with ancient ruins, fearsome monsters, and legendary treasures, crafted with rich lore and intricate design. Perfectly challenging and immersive, offering endless exploration, epic battles, and unforgettable adventures at every turn.
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header mb-3 mt-3"><a href="#collapseTwo" class="d-block text-dark p-3" data-toggle="collapse">Dark souls 3</a></div>
+            </div>
+            <div class="collapse" id="collapseTwo" data-parent="#accordion">
+                <div class="card-body text-secondary">
+                    A bleak and crumbling world filled with fading embers, twisted knights, and forgotten kingdoms, crafted with haunting lore and masterful design. Brutally challenging and deeply atmospheric, offering relentless combat, hidden paths, and unforgettable triumphs for those brave enough to rise from the ashes.
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header"><a href="#collapseThree" class="d-block text-dark p-3" data-toggle="collapse">Sekiro</a></div>
+            </div>
+            <div class="collapse" id="collapseThree" data-parent="#accordion">
+                <div class="card-body text-secondary">
+                    A war-torn land shaped by skilled warriors, mythical creatures, and ancient secrets, crafted with sharp storytelling and elegant precision. Intensely fast and rewarding, offering fierce sword duels, vertical exploration, and unforgettable moments of mastery for those who dare to walk the shinobi’s path.
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="container-fluid p-4 bg-light">
+            <h2 class="text-center text-dark">Translate from Arabic to English</h2>
+        </div>
+        <div class="container-fluid">
+            <h2 class="p-2 text-dark">Write And Translate <a href="#" class="">Press Here</a></h2>
+            <button class="btn btn-dark text-white ml-2 mb-5">Copy</button>
+            <textarea class="form-control ml-2 rounded shadow p-4 mb-4 bg-white" rows="9" id="comment" placeholder="translate:"></textarea>
+        </div>
+        <hr>
+        <div class="container-fluid p-4 bg-light">
+            <h2 class="text-center text-dark">Translate from Arabic to Frensh</h2>
+        </div>
+        <div class="container-fluid">
+            <h2 class="p-2 text-dark">Write And Translate <a href="#" class="">Press Here</a></h2>
+            <button class="btn btn-dark text-white ml-2 mb-5">Copy</button>
+            <textarea class="form-control ml-2 rounded shadow p-4 mb-4 bg-white" rows="9" id="comment" placeholder="translate:"></textarea>
+        </div>
+        <hr>
+        <div class="container-fluid p-4 bg-light">
+            <h2 class="text-center text-dark">Translate from Arabic to German</h2>
+        </div>
+        <div class="container-fluid">
+            <h2 class="p-2 text-dark">Write And Translate <a href="#" class="">Press Here</a></h2>
+            <button class="btn btn-dark text-white ml-2 mb-5">Copy</button>
+            <textarea class="form-control ml-2 rounded shadow p-4 mb-4 bg-white" rows="9" id="comment" placeholder="translate:"></textarea>
+        </div>
+        <hr>
+        <div class="container-fluid" style="background-image: url(images/background.png); height: 450px; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;"></div>
+            <div class="container-fluid pt-5 pb-5">
+                <h2 class="bg-light rounded text-dark text-center pt-4 pb-4">Most popular games in our studio</h2>
+                <div class="container my-5">
+                    <div class="row">
+                        <div class="col-12 col-sm-6 col-md-4 mb-5 d-flex">
+                            <div class="card shadow p-2 bg-light card_ani">
+                                <img class="card-img-top" src="images/img1_1.png" alt="">
+                                <div class="card-body">
+                                    <h5 class="font-weight-bold text-dark">Elden ring</h5>
+                                    <div class="d-flex justify-content-end">
+                                        <button class="btn btn-dark text-white p-2" style="width: 100px;">SHOW</button>
+                                    </div>
+                                    <p class="bg-light text-secondary mt-3">An open-world action RPG set in the mystical Lands Between. Explore massive regions, battle towering bosses, and forge your own path through a breathtaking fantasy world.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 mb-5 d-flex">
+                            <div class="card shadow p-2 bg-light card_ani">
+                                <img class="card-img-top" src="images/img1_2.png" alt="">
+                                <div class="card-body">
+                                    <h5 class="font-weight-bold text-dark">DARK SOULS 3</h5>
+                                    <div class="d-flex justify-content-end">
+                                        <button class="btn btn-dark text-white p-2" style="width: 100px;">SHOW</button>
+                                    </div>
+                                    <p class="bg-light text-secondary mt-3">Blazing fast combat in a world on the edge of ruin.Fight lords of cinder, explore breathtaking ruined cities, and face the end of fire with sword, spell, or both.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 mb-5 d-flex">
+                            <div class="card shadow p-2 bg-light card_ani">
+                                <img class="card-img-top" src="images/img1_3.png" alt="">
+                                <div class="card-body">
+                                    <h5 class="font-weight-bold text-dark">SEKIRO: SHADOWS DIE TWICE</h5>
+                                    <div class="d-flex justify-content-end">
+                                        <button class="btn btn-dark text-white p-2" style="width: 100px;">SHOW</button>
+                                    </div>
+                                    <p class="bg-light text-secondary mt-3">A brutal dance of steel set in a mythic Sengoku-era Japan.Parry, deflect, and strike with perfect timing as you duel deadly samurai, monsters, and towering bosses.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12 col-sm-6 col-md-4 mb-5 d-flex">
+                            <div class="card shadow p-2 bg-light card_ani">
+                                <img class="card-img-top" src="images/img1_4.png" alt="">
+                                <div class="card-body">
+                                    <h5 class="font-weight-bold text-dark">DARK SOULS 2</h5>
+                                    <div class="d-flex justify-content-end">
+                                        <button class="btn btn-dark text-white p-2" style="width: 100px;">SHOW</button>
+                                    </div>
+                                    <p class="bg-light text-secondary mt-3">A lonely trek through a world swallowed by fog and forgotten history.Strange kingdoms, twisted bosses, and countless builds to experiment with as you chase a fading curse.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 mb-5 d-flex">
+                            <div class="card shadow p-2 bg-light card_ani">
+                                <img class="card-img-top" src="images/img1_5.png" alt="">
+                                <div class="card-body">
+                                    <h5 class="font-weight-bold text-dark">ARMORED CORE VI: FIRES OF RUBICON</h5>
+                                    <div class="d-flex justify-content-end">
+                                        <button class="btn btn-dark text-white p-2" style="width: 100px;">SHOW</button>
+                                    </div>
+                                    <p class="bg-light text-secondary mt-3">High-speed mech battles with fully customizable machines.Boost, dodge, and unleash a storm of missiles and lasers in intense missions across a burning world.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 mb-5 d-flex">
+                            <div class="card shadow p-2 bg-light card_ani">
+                                <img class="card-img-top" src="images/img1_6.png" alt="">
+                                <div class="card-body">
+                                    <h5 class="font-weight-bold text-dark">DARK SOULS</h5>
+                                    <div class="d-flex justify-content-end">
+                                        <button class="btn btn-dark text-white p-2" style="width: 100px;">SHOW</button>
+                                    </div>
+                                    <p class="bg-light text-secondary mt-3">A grim journey through a dying kingdom, filled with cursed knights, undead horrors, and ancient dragons.Each step is a risk, each victory feels earned, and every bonfire is a breath of relief.</p>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-sm-6 col-md-3 mb-5 d-flex">
+                            <div class="card shadow p-2 bg-light card_ani">
+                                <img class="card-img-top" src="images/img1_7.png" alt="">
+                                <div class="card-body">
+                                    <h5 class="font-weight-bold text-dark">ELDEN RING: NIGHTREIGN</h5>
+                                    <div class="d-flex justify-content-end">
+                                        <button class="btn btn-dark text-white p-2" style="width: 100px;">SHOW</button>
+                                    </div>
+                                    <p class="bg-light text-secondary mt-3">A darker chapter set under an endless, cursed night.Face new twisted foes, uncover forbidden secrets, and master fresh powers as the shadows tighten around the Lands Between.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-3 mb-5 d-flex">
+                            <div class="card shadow p-2 bg-light card_ani">
+                                <img class="card-img-top" src="images/img1_8.png" alt="">
+                                <div class="card-body">
+                                    <h5 class="font-weight-bold text-dark">Bloodborne</h5>
+                                    <div class="d-flex justify-content-end">
+                                        <button class="btn btn-dark text-white p-2" style="width: 100px;">SHOW</button>
+                                    </div>
+                                    <p class="bg-light text-secondary mt-3">Hunt through gothic streets filled with terrifying creatures and cosmic horrors. Fast combat, mysterious lore, and atmospheric storytelling define this haunting adventure.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <div class="container-fluid" style="background-image: url(images/background.png); height: 350px; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;"></div>
+        <div class="container-fluid pt-2 pb-4 ">
+            <hr>
+            <h2 class="bg-light rounded text-dark text-center pb-4 pt-4">..Thanks for..</h2>
+            <div class="row pt-5">
+                <div class="col-md-4 c_card">
+                    <div class="card bg-light" style="height: 290px; border-radius: 20px; width:360px;">
+                        <img src="images/img2_1.png" alt="employ person" class="card-img h-100 w-100" style="border-radius: 20px;">
+                        <div class="card-img-overlay" style="background-color: rgba(202, 199, 199, 0.568); border-radius: 20px;">
+                            <h4 class="card-title text-dark">All Thanks And Appreciation</h4>
+                            <p class="card-text text-secondary ">🕔 June 21, 2025</p>
+                            <img src="images/img2_1.png" alt="" class="rounded-pill border border-2 border-white position-absolute" style="width: 100px; height: 120px; bottom: 55px; left: 20px; object-fit: cover;">
+                            <div style="position: absolute; bottom: 5px; left: 20px;">
+                                <p class="mb-1 fw-semibold text-dark">Omar Al-Hassan</p>
+                                <p class="mb-0 fst-italic text-secondary">Front-End Developer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 c_card">
+                    <div class="card bg-light" style="height: 290px; border-radius: 20px; width:360px;">
+                        <img src="images/img2_2.png" alt="employ person" class="card-img h-100 w-100" style="border-radius: 20px;">
+                        <div class="card-img-overlay" style="background-color: rgba(202, 199, 199, 0.568); border-radius: 20px;">
+                            <h4 class="card-title text-dark">All Thanks And Appreciation</h4>
+                            <p class="card-text text-secondary ">🕔 June 21, 2025</p>
+                            <img src="images/img2_2.png" alt="" class="rounded-pill border border-2 border-white position-absolute" style="width: 100px; height: 120px; bottom: 55px; left: 20px; object-fit: cover;">
+                            <div style="position: absolute; bottom: 5px; left: 20px;">
+                                <p class="mb-1 fw-semibold text-dark">Khalid Rahman</p>
+                                <p class="mb-0 fst-italic text-secondary">Operations & Strategy Director</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 c_card">
+                    <div class="card bg-light" style="height: 290px; border-radius: 20px; width:360px;">
+                        <img src="images/img2_3.png" alt="employ person" class="card-img h-100 w-100" style="border-radius: 20px;">
+                        <div class="card-img-overlay" style="background-color: rgba(202, 199, 199, 0.568); border-radius: 20px;">
+                            <h4 class="card-title text-dark">All Thanks And Appreciation</h4>
+                            <p class="card-text text-secondary ">🕔 June 21, 2025</p>
+                            <img src="images/img2_3.png" alt="" class="rounded-pill border border-2 border-white position-absolute" style="width: 100px; height: 120px; bottom: 55px; left: 20px; object-fit: cover;">
+                            <div style="position: absolute; bottom: 5px; left: 20px;">
+                                <p class="mb-1 fw-semibold text-dark">Yusuf Siddiq</p>
+                                <p class="mb-0 fst-italic text-secondary">Business Development Manager</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid">
+                <h2 class="text-dark text-center mt-5 pt-5">Fromsoftware news</h2>
+                <div class="podcast-card row no-gutters my-4 mt-5 bg-light shadow p-4 mb-4">
+                    <div class="col-md-7 p-4">
+                        <h3 class="font-weight-bold text-dark">Elden Ring: Shadow of the Erdtree Expansion Announced</h3>
+                        <p class="text-secondary mb-1"><b>Mon. Feb 12th 2025</b></p>
+                        <p class="card-text d-inline-block pb-2"style="font-size:12px; border-bottom:4px solid rgba(52, 58, 64); width:60px;"></p>
+                        <p class="mt-3 text-secondary" style="line-height: 1.7;">
+                            FromSoftware has officially revealed Shadow of the Erdtree, a massive expansion for Elden Ring. The DLC promises new regions, fearsome bosses, deeper lore, and expanded combat mechanics, pushing players once again into the unknown corners of the Lands Between.
+                        </p>
+                        <div class="d-flex mt-4">
+                            <button class="btn btn-dark text-white mr-2">
+                                <i class="fas fa-podcast"></i> Podcast
+                            </button>
+                            <button class="btn btn-dark text-white border mr-2">
+                                <i class="far fa-clock"></i> 43 mins
+                            </button>
+                            <button class="btn btn-dark text-white">
+                                <i class="fas fa-play"></i> Play Episode
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <img src="images/img3_1.png" class="slanted-img">
+                    </div>
+                </div>
+                <div class="podcast-card row no-gutters my-4 mt-5 bg-light shadow p-4 mb-4">
+                    <div class="col-md-5">
+                        <img src="images/img3_2.png" class="slanted2-img">
+                    </div>
+                    <div class="col-md-7 p-4">
+                        <h3 class="font-weight-bold text-dark">Armored Core VI Receives Major Balance Update</h3>
+                        <p class="text-secondary mb-1"><b>Thu. Mar 21st 2025</b></p>
+                        <p class="card-text d-inline-block pb-2"style="font-size:12px; border-bottom:4px solid rgba(52, 58, 64); width:60px;"></p>
+                        <p class="mt-3 text-secondary" style="line-height: 1.7;">
+                            A new update for Armored Core VI: Fires of Rubicon introduces balance adjustments, performance optimizations, and improved mission replay options. The patch focuses on refining mech customization and enhancing competitive and PvE gameplay.
+                        </p>
+                        <div class="d-flex mt-4">
+                            <button class="btn btn-dark text-white mr-2">
+                                <i class="fas fa-podcast"></i> Podcast
+                            </button>
+                            <button class="btn btn-dark text-white border mr-2">
+                                <i class="far fa-clock"></i> 43 mins
+                            </button>
+                            <button class="btn btn-dark text-white">
+                                <i class="fas fa-play"></i> Play Episode
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="podcast-card row no-gutters my-4 mt-5 bg-light shadow p-4 mb-4">
+                    <div class="col-md-7 p-4">
+                        <h3 class="font-weight-bold text-dark">Bloodborne Community Buzzes Over Remaster Rumors</h3>
+                        <p class="text-secondary mb-1"><b>Sat. Apr 6th 2025</b></p>
+                        <p class="card-text d-inline-block pb-2"style="font-size:12px; border-bottom:4px solid rgba(52, 58, 64); width:60px;"></p>
+                        <p class="mt-3 text-secondary" style="line-height: 1.7;">
+                            Speculation continues as fans discuss potential remaster plans for Bloodborne. While no official confirmation has been made, recent developer interviews and internal changes have reignited hope for a next-generation upgrade.
+                        </p>
+                        <div class="d-flex mt-4">
+                            <button class="btn btn-dark text-white mr-2">
+                                <i class="fas fa-podcast"></i> Podcast
+                            </button>
+                            <button class="btn btn-dark text-white border mr-2">
+                                <i class="far fa-clock"></i> 43 mins
+                            </button>
+                            <button class="btn btn-dark text-white">
+                                <i class="fas fa-play"></i> Play Episode
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <img src="images/img3_3.png" class="slanted-img">
+                    </div>
+                </div>
+                <div class="podcast-card row no-gutters my-4 mt-5 bg-light shadow p-4 mb-4">
+                    <div class="col-md-5">
+                        <img src="images/img3_4.png" class="slanted2-img">
+                    </div>
+                    <div class="col-md-7 p-4">
+                        <h3 class="font-weight-bold text-dark">FromSoftware Reflects on the Legacy of Dark Souls</h3>
+                        <p class="text-secondary mb-1"><b>Wed. May 29th 2025</b></p>
+                        <p class="card-text d-inline-block pb-2"style="font-size:12px; border-bottom:4px solid rgba(52, 58, 64); width:60px;"></p>
+                        <p class="mt-3 text-secondary" style="line-height: 1.7;">
+                            In a recent interview, FromSoftware developers reflected on the lasting impact of the Dark Souls series. They discussed its influence on modern game design, player-driven storytelling, and how its philosophy continues to shape future projects.
+                        </p>
+                        <div class="d-flex mt-4">
+                            <button class="btn btn-dark text-white mr-2">
+                                <i class="fas fa-podcast"></i> Podcast
+                            </button>
+                            <button class="btn btn-dark text-white border mr-2">
+                                <i class="far fa-clock"></i> 43 mins
+                            </button>
+                            <button class="btn btn-dark text-white">
+                                <i class="fas fa-play"></i> Play Episode
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center pt-5 ml-5 pl-5">
+                <div class="col-md-3">
+                    <div class="card bg-light change-card" style="width: 200px; height: 260px;">
+                        <div class="card-body">
+                            <h4 class="card-title text-dark text-center">Subscribe Now</h4>
+                            <img src="images/img4_1.png" alt="" class="subscribe-img">
+                            <h5 class="mt-4 text-center"><a href="#">Go to link</a></h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card bg-light change-card" style="width: 200px; height: 260px;">
+                        <div class="card-body">
+                            <h4 class="card-title text-dark text-center">Subscribe Now</h4>
+                            <img src="images/img4_2.png" alt="" class="subscribe-img">
+                            <h5 class="mt-4 text-center"><a href="#">Go to link</a></h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card bg-light change-card" style="width: 200px; height: 260px;">
+                        <div class="card-body">
+                            <h4 class="card-title text-dark text-center">Subscribe Now</h4>
+                            <img src="images/img4_3.png" alt="" class="subscribe-img">
+                            <h5 class="mt-4 text-center"><a href="#">Go to link</a></h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card bg-light change-card" style="width: 200px; height: 260px;">
+                        <div class="card-body">
+                            <h4 class="card-title text-dark text-center">Subscribe Now</h4>
+                            <img src="images/img4_4.png" alt="" class="subscribe-img">
+                            <h5 class="mt-4 text-center"><a href="#">Go to link</a></h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        <br>
+        <footer class="bg-light text-dark pt-5">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3 mb-4">
+                        <h4 class="text-dark">FromSoftware</h4>
+                        <p class="small mt-3 text-secondary">
+                            Tokyo, Japan<br>
+                            Masters of Dark Fantasy & Action RPG Design
+                        </p>
+                        <p class="small text-secondary">
+                            FromSoftware is known for creating deeply challenging games with rich lore,
+                            unforgettable worlds, and combat that rewards mastery and patience.
+                        </p>
+                    </div>
+                    <div class="col-md-3 mb-4 border-left border-secondary pl-4">
+                        <h6 class="text-dark">About the Studio</h6>
+                        <hr class="bg-secondary w-25 ml-0">
+                        <p class="small text-secondary">
+                            A legendary Japanese game studio behind Dark Souls, Elden Ring, Bloodborne,
+                            Sekiro, and Armored Core.
+                        </p>
+                        <button class="btn btn-dark text-white btn-sm mb-2">Studio History</button><br>
+                        <button class="btn btn-dark text-white btn-sm">Contact Team</button>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <h6 class="text-dark">Explore Worlds</h6>
+                        <hr class="bg-secondary w-25 ml-0">
+                        <div class="row">
+                            <div class="col-6">
+                                <ul class="list-unstyled small">
+                                    <li><a href="#" class="text-secondary">Elden Ring</a></li>
+                                    <li><a href="#" class="text-secondary">Dark Souls</a></li>
+                                    <li><a href="#" class="text-secondary">Dark Souls II</a></li>
+                                    <li><a href="#" class="text-secondary">Dark Souls III</a></li>
+                                    <li><a href="#" class="text-secondary">Sekiro</a></li>
+                                    <li><a href="#" class="text-secondary">Bloodborne</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-6">
+                                <ul class="list-unstyled small">
+                                    <li><a href="#" class="text-secondary">Armored Core VI</a></li>
+                                    <li><a href="#" class="text-secondary">Game Lore</a></li>
+                                    <li><a href="#" class="text-secondary">Boss Guides</a></li>
+                                    <li><a href="#" class="text-secondary">Updates</a></li>
+                                    <li><a href="#" class="text-secondary">Community</a></li>
+                                    <li><a href="#" class="text-secondary">Support</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <h6 class="text-dark">Hunter’s Journal</h6>
+                        <hr class="bg-secondary w-25 ml-0">
+                        <div class="d-flex mb-3">
+                            <a href="#" class="btn btn-dark btn-sm mr-2">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="btn btn-dark btn-sm mr-2">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="btn btn-dark btn-sm">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                        <form class="form-inline">
+                            <input type="text" class="form-control form-control-sm mr-2" placeholder="Search lore...">
+                            <button class="btn btn-dark  btn-sm">Go</button>
+                        </form>
+                        <p class="small mt-3 text-secondary">
+                            Stay updated with the latest FromSoftware news, expansions, and developer insights.
+                        </p>
+                    </div>
+                </div>
+                <hr class="bg-secondary">
+                <p class="text-center small mb-0 pb-3">
+                    © 2026 FromSoftware Fan Project. All rights reserved.
+                </p>
+            </div>
+        </footer>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
